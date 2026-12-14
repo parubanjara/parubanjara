@@ -14,6 +14,12 @@ I enjoy working with people who want to make complex data easier to understand a
 
 ## Public projects on GitHub
 
+### Agent skills
+
+#### [Accessibility Checker Skill](https://github.com/parubanjara/accessibility-checker-skill) <sup>`JavaScript` `axe-core`</sup>
+
+A coding-agent skill that scans a web page for accessibility issues and creates a standalone HTML report with prioritized findings.
+
 ### Machine learning and data science
 
 #### [Automating Helpfulness Scoring for LLM Responses](https://github.com/parubanjara/applied-machine-learning) <sup>`Python` `Jupyter Notebook`</sup>
@@ -43,10 +49,6 @@ An [interactive data story](https://parubanjara.github.io/si649-data-visualizati
 A portfolio of maps and spatial analyses covering cartographic design, projections, isochrones, geoprocessing, and suitability analysis.
 
 ### Web development and tools
-
-#### [Accessibility Checker Skill](https://github.com/parubanjara/accessibility-checker-skill) <sup>`JavaScript` `axe-core`</sup>
-
-A coding-agent skill that scans a web page for accessibility issues and creates a standalone HTML report with prioritized findings.
 
 #### [Interactive Applications](https://github.com/parubanjara/Interactive-applications-2024) <sup>`JavaScript` `HTML` `CSS`</sup>
 
